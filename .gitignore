@@ -1,1 +1,11 @@
-build/\n.gradle/\nout/\n*.iml\n.idea/\n*.class\n*.dex\n*.apk\n.DS_Store\nThumbs.db\n
+build/
+amethyst-decompiled/build/
+.gradle/
+out/
+*.iml
+.idea/
+*.class
+*.dex
+*.apk
+.DS_Store
+Thumbs.db
