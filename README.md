@@ -11,6 +11,8 @@
 ![Android](https://img.shields.io/badge/Android-5.0%2B%20(API%2021%2B)-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![APK](https://img.shields.io/badge/APK-%7E233%20MB-blue?style=flat-square)
 
+**Diğer Platformlar:** [Windows](https://github.com/yoyomytr01/ply-launcher) • [Linux / Arch](https://github.com/yoyomytr01/ply-launcher-linux)
+
 </div>
 
 > **Ply Launcher**, Amethyst 1.1.7 üzerine inşa edilmiş, **Create: Fly High** modpack'i gömülü gelen bir Android Minecraft launcher'ıdır. Microsoft / premium hesaba gerek duymadan yerel (offline) hesapla oynayabilirsiniz.
