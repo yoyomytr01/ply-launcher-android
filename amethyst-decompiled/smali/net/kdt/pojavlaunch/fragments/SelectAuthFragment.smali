@@ -29,9 +29,9 @@
 
     move-result-object p1
 
-    const-class v0, Lnet/kdt/pojavlaunch/fragments/MicrosoftLoginFragment;
+    const-class v0, Lnet/kdt/pojavlaunch/fragments/LocalLoginFragment;
 
-    const-string v1, "MICROSOFT_LOGIN_FRAGMENT"
+    const-string v1, "LOCAL_LOGIN_FRAGMENT"
 
     const/4 v2, 0x0
 
@@ -87,6 +87,10 @@
     move-result-object p2
 
     check-cast p2, Landroid/widget/Button;
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p2, v0}, Landroid/widget/Button;->setVisibility(I)V
 
     const v0, 0x7f0a006a
 

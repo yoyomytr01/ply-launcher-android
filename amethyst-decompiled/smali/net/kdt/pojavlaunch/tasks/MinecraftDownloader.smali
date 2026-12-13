@@ -2082,7 +2082,7 @@
     :try_start_0
     iget-boolean v3, p0, Lnet/kdt/pojavlaunch/tasks/MinecraftDownloader;->isLocalProfile:Z
 
-    if-nez v3, :cond_1
+    if-nez v3, :cond_0
 
     iget-boolean v3, p0, Lnet/kdt/pojavlaunch/tasks/MinecraftDownloader;->isOnline:Z
 

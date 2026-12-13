@@ -4817,6 +4817,10 @@
 .method public static hasOnlineProfile()Z
     .locals 3
 
+    const/4 v0, 0x1
+
+    return v0
+
     .line 1834
     invoke-static {}, Lnet/kdt/pojavlaunch/PojavProfile;->getAllProfiles()Ljava/util/List;
 

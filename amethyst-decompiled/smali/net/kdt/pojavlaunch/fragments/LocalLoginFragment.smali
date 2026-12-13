@@ -178,6 +178,23 @@
 
     move-result-object p1
 
+    new-instance v1, Lnet/kdt/pojavlaunch/value/MinecraftAccount;
+
+    invoke-direct {v1}, Lnet/kdt/pojavlaunch/value/MinecraftAccount;-><init>()V
+
+    iput-object p1, v1, Lnet/kdt/pojavlaunch/value/MinecraftAccount;->username:Ljava/lang/String;
+
+    :try_start_ply
+    invoke-virtual {v1}, Lnet/kdt/pojavlaunch/value/MinecraftAccount;->save()Ljava/lang/String;
+    :try_end_ply
+    .catch Ljava/io/IOException; {:try_start_ply .. :try_end_ply} :ply_save_ex
+
+    goto :ply_save_done
+
+    :ply_save_ex
+    move-exception v1
+
+    :ply_save_done
     const-string v0, ""
 
     filled-new-array {p1, v0}, [Ljava/lang/String;

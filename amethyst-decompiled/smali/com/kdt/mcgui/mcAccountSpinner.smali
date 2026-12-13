@@ -326,7 +326,7 @@
     .line 288
     iget-boolean v0, p1, Lnet/kdt/pojavlaunch/value/MinecraftAccount;->isMicrosoft:Z
 
-    if-eqz v0, :cond_2
+    goto :cond_2
 
     .line 289
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -1116,6 +1116,10 @@
 
 .method synthetic lambda$new$3$com-kdt-mcgui-mcAccountSpinner(Ljava/lang/String;Landroid/net/Uri;)Z
     .locals 3
+
+    const/4 v0, 0x0
+
+    return v0
 
     .line 128
     iget-object p1, p0, Lcom/kdt/mcgui/mcAccountSpinner;->mLoginBarPaint:Landroid/graphics/Paint;
