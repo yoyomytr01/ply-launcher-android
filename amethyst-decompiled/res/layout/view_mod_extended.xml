@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="#ffff0000" android:id="@id/mod_extended_error_textview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_modpack_download_error" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatSpinner android:id="@id/mod_extended_version_spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_moderate" android:layout_marginBottom="@dimen/padding_moderate" android:minHeight="@dimen/_30sdp" app:layout_constraintTop_toBottomOf="@id/mod_extended_error_textview" />
+    <com.kdt.mcgui.MineButton android:enabled="false" android:id="@id/mod_extended_select_version_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_large" android:layout_marginTop="@dimen/padding_moderate" android:layout_marginRight="@dimen/padding_large" android:layout_marginBottom="@dimen/padding_large" android:text="@string/generic_install" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/mod_extended_version_spinner" />
+</androidx.constraintlayout.widget.ConstraintLayout>

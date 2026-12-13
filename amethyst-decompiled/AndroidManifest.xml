@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="org.angelauramc.amethyst" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-feature android:glEsVersion="0x20000"/>
+    <uses-feature android:name="android.hardware.type.pc" android:required="false"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <queries>
+        <package android:name="net.kdt.pojavlaunch.ffmpeg"/>
+    </queries>
+    <application android:allowBackup="true" android:allowNativeHeapPointerTagging="false" android:appCategory="game" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:hasFragileUserData="true" android:icon="@mipmap/ic_launcher" android:isGame="true" android:label="@string/app_name" android:name="net.kdt.pojavlaunch.PojavApplication" android:process=":launcher" android:resizeableActivity="true" android:roundIcon="@mipmap/ic_launcher_round" android:theme="@style/AppTheme">
+        <activity android:exported="false" android:name="net.kdt.pojavlaunch.MissingStorageActivity"/>
+        <meta-data android:name="android.max_aspect" android:value="ratio_float"/>
+        <activity android:exported="true" android:label="@string/app_short_name" android:launchMode="singleTop" android:name="net.kdt.pojavlaunch.TestStorageActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_short_name" android:name="net.kdt.pojavlaunch.LauncherActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden" android:exported="true" android:launchMode="singleInstance" android:name="net.kdt.pojavlaunch.ImportControlActivity" android:windowSoftInputMode="stateVisible">
+            <intent-filter android:label="@string/import_control_label" android:scheme="content">
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/json"/>
+                <data android:mimeType="text/json"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize" android:name="net.kdt.pojavlaunch.FatalErrorActivity" android:theme="@style/Theme.AppCompat.DayNight.Dialog"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize" android:name="net.kdt.pojavlaunch.ShowErrorActivity" android:theme="@style/Theme.AppCompat.DayNight.Dialog"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize" android:name="net.kdt.pojavlaunch.ExitActivity" android:theme="@style/Theme.AppCompat.DayNight.Dialog"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="net.kdt.pojavlaunch.JavaGUILauncherActivity" android:process=":gui_installer" android:screenOrientation="sensorLandscape"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:name="net.kdt.pojavlaunch.CustomControlsActivity" android:screenOrientation="sensorLandscape">
+            <intent-filter>
+                <action android:name=".CustomControlsActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTop" android:name="net.kdt.pojavlaunch.MainActivity" android:process=":game" android:screenOrientation="sensorLandscape" android:windowSoftInputMode="adjustResize"/>
+        <provider android:authorities="@string/storageProviderAuthorities" android:exported="true" android:grantUriPermissions="true" android:name="net.kdt.pojavlaunch.scoped.FolderProvider" android:permission="android.permission.MANAGE_DOCUMENTS">
+            <intent-filter>
+                <action android:name="android.content.action.DOCUMENTS_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <service android:foregroundServiceType="dataSync" android:name="net.kdt.pojavlaunch.services.ProgressService"/>
+        <service android:foregroundServiceType="specialUse" android:name="net.kdt.pojavlaunch.services.GameService" android:process=":game">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This application is intended to run a 3rd-party piece of software which cannot be managed using the activity's saved instance state. This service is used for background persistence of this piece of software."/>
+        </service>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+    </application>
+</manifest>

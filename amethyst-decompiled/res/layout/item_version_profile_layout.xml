@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fr.spse.extended_view.ExtendedTextView android:gravity="center_vertical" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/_52sdp" android:drawablePadding="@dimen/_19sdp" android:paddingStart="@dimen/_17sdp" app:drawableStartIntegerScaling="true" app:drawableStartSize="@dimen/_36sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

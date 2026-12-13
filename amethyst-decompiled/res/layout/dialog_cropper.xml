@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.kdt.pojavlaunch.imgcropper.CropperView android:id="@id/crop_dialog_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_moderate" android:layout_marginBottom="@dimen/padding_moderate" android:layout_marginStart="@dimen/padding_medium" android:layout_marginEnd="@dimen/padding_medium" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_medium" android:layout_marginBottom="@dimen/padding_medium" android:layout_marginStart="@dimen/padding_medium" android:layout_marginEnd="@dimen/padding_medium">
+        <ToggleButton android:id="@id/crop_dialog_hlock" android:layout_width="0.0dp" android:layout_height="match_parent" android:textOn="@string/cropper_lock_horizontal" android:textOff="@string/cropper_lock_horizontal" android:layout_weight="1.0" />
+        <ToggleButton android:id="@id/crop_dialog_vlock" android:layout_width="0.0dp" android:layout_height="match_parent" android:textOn="@string/cropper_lock_vertical" android:textOff="@string/cropper_lock_vertical" android:layout_weight="1.0" />
+        <Button android:id="@id/crop_dialog_reset" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/cropper_reset" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/crop_dialog_progressbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+</LinearLayout>

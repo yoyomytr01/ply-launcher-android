@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/customctrl_drawerlayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentRight="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <net.kdt.pojavlaunch.customcontrols.handleview.DrawerPullButton android:id="@id/drawer_button" android:padding="6.0dp" android:layout_width="40.0dp" android:layout_height="20.0dp" android:elevation="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hint_control_mapping" android:layout_alignParentRight="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <net.kdt.pojavlaunch.customcontrols.ControlLayout android:id="@id/customctrl_controllayout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ListView android:layout_gravity="right" android:id="@id/customctrl_navigation_view" android:background="?colorBackgroundFloating" android:fitsSystemWindows="false" android:layout_width="200.0dp" android:layout_height="match_parent" />
+</androidx.drawerlayout.widget.DrawerLayout>

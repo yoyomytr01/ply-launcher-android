@@ -1,0 +1,54 @@
+.class public final synthetic Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog$$ExternalSyntheticLambda10;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lnet/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog$$ExternalSyntheticLambda10;->f$0:Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onProgressChanged(Landroid/widget/SeekBar;IZ)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog$$ExternalSyntheticLambda10;->f$0:Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog;
+
+    invoke-virtual {v0, p1, p2, p3}, Lnet/kdt/pojavlaunch/prefs/QuickSettingSideDialog;->lambda$setupListeners$8$net-kdt-pojavlaunch-prefs-QuickSettingSideDialog(Landroid/widget/SeekBar;IZ)V
+
+    return-void
+.end method
+
+.method public synthetic onStartTrackingTouch(Landroid/widget/SeekBar;)V
+    .locals 0
+
+    .line 0
+    invoke-static {p0, p1}, Lnet/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener$-CC;->$default$onStartTrackingTouch(Lnet/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener;Landroid/widget/SeekBar;)V
+
+    return-void
+.end method
+
+.method public synthetic onStopTrackingTouch(Landroid/widget/SeekBar;)V
+    .locals 0
+
+    .line 0
+    invoke-static {p0, p1}, Lnet/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener$-CC;->$default$onStopTrackingTouch(Lnet/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener;Landroid/widget/SeekBar;)V
+
+    return-void
+.end method

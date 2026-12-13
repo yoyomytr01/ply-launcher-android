@@ -1,0 +1,36 @@
+.class public final synthetic Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment$$ExternalSyntheticLambda5;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment$$ExternalSyntheticLambda5;->f$0:Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment$$ExternalSyntheticLambda5;->f$0:Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment;
+
+    invoke-virtual {v0, p1}, Lnet/kdt/pojavlaunch/fragments/ProfileEditorFragment;->lambda$onViewCreated$1$net-kdt-pojavlaunch-fragments-ProfileEditorFragment(Landroid/view/View;)V
+
+    return-void
+.end method

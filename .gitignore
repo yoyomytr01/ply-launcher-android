@@ -1,0 +1,1 @@
+build/\n.gradle/\nout/\n*.iml\n.idea/\n*.class\n*.dex\n*.apk\n.DS_Store\nThumbs.db\n

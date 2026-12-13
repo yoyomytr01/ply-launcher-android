@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app2="http://schemas.android.com/apk/res-auto">
+    <net.kdt.pojavlaunch.prefs.BackButtonPreference />
+    <PreferenceCategory android:title="@string/preference_category_miscellaneous">
+        <SwitchPreference android:icon="@drawable/ic_setting_hash_verification" android:title="@string/mcl_setting_check_libraries" android:key="checkLibraries" android:summary="@string/mcl_setting_check_libraries_subtitle" android:defaultValue="true" />
+        <SwitchPreference android:title="@string/arc_capes_title" android:key="arc_capes" android:summary="@string/arc_capes_desc" android:defaultValue="false" />
+        <androidx.preference.ListPreference android:entries="@array/download_source_names" android:title="@string/preference_download_source_title" android:key="downloadSource" android:summary="@string/preference_download_source_description" android:defaultValue="default" android:entryValues="@array/download_source_values" app2:useSimpleSummaryProvider="true" />
+        <SwitchPreference android:title="@string/preference_verify_manifest_title" android:key="verifyManifest" android:summary="@string/preference_verify_manifest_description" android:defaultValue="true" />
+        <SwitchPreference android:title="@string/preference_vulkan_driver_system_title" android:key="zinkPreferSystemDriver" android:summary="@string/preference_vulkan_driver_system_description" android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>
